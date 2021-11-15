@@ -1,1 +1,1 @@
-Welcome to the YH69 wiki!
+Welcome to the SY69 
